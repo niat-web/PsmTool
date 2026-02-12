@@ -1,0 +1,409 @@
+[00:00:22]  Hi, I'm Gitesh.
+[00:00:23]  Good morning.
+[00:00:26]  Hi, sir.
+[00:00:27]  Good morning.
+[00:00:28]  Can you turn on your camera?
+[00:00:35]  Okay, tell me about yourself, Ankitish.
+[00:00:44]  Okay.
+[00:00:46]  Actually, my name is Vengresh Chaudhary.
+[00:00:48]  I am from Nizamabad.
+[00:00:51]  I was studying in Hyderabad, Siddhartha Degree College.
+[00:00:58]  As of now, I didn't do any...
+[00:01:02]  Projects in real life sir okay so you are from which branch i am from bcom ca okay general application sir okay
+[00:01:16]  Yeah, you can continue about your introduction.
+[00:01:24]  That's it, sir.
+[00:01:25]  I think that's it.
+[00:01:29]  Okay.
+[00:01:29]  So why you told you are from a commerce background, right?
+[00:01:33]  So why you choose like the full stack domain?
+[00:01:36]  Why you want to decide?
+[00:01:40]  Actually, from the day one I have started this course, I was very interested about it in itself.
+[00:01:47]  That's the reason while I am pursuing in my college, I have started doing a little bit of programs.
+[00:01:57]  Okay.
+[00:01:58]  I just...
+[00:01:59]  I have lots of curiosity to how to build it, websites and everything about how this, for example, if you run WhatsApp or something else, how this guys are running in background, I have to know how it is going on.
+[00:02:14]  Okay.
+[00:02:15]  So after joining this program, like have you did any hands on like have you developed any websites?
+[00:02:23]  No, sir.
+[00:02:24]  Still not heard anything.
+[00:02:26]  Okay.
+[00:02:26]  So tell me about your learning journey.
+[00:02:29]  Like so in your learning journey.
+[00:02:30]  So what are all the topics you have learned and how comfortable with you are with those topics?
+[00:02:37]  As of now, I have learned JavaScript and as well as HTML, CSS, sir.
+[00:02:44]  I think I am perfect with both of them.
+[00:02:46]  Okay, so you completed JavaScript.
+[00:02:50]  So you have hands-on experience in creating dynamic and static websites.
+[00:02:55]  Sir?
+[00:02:57]  I think JavaScript was not done yet, sir.
+[00:03:00]  It was going on.
+[00:03:03]  Okay.
+[00:03:03]  Tell me like how much, so what is the latest topic that you covered in JavaScript?
+[00:03:10]  Array and objects, sir.
+[00:03:12]  Okay.
+[00:03:16]  Okay, so you can build the static websites, right?
+[00:03:23]  like design part you can do i i did it with um html and css sir oh yeah only html and css is fine so for example you are building a um
+[00:03:36]  e-commerce website okay okay let us take amazon as an example so you are uh building a clone of an amazon application
+[00:03:45]  Okay.
+[00:03:46]  Okay.
+[00:03:47]  So in the homepage, you have some banner.
+[00:03:51]  Okay.
+[00:03:51]  Okay.
+[00:03:52]  And on your left hand side, you have a dashboard kind of thing like where people can do apply the categories, they can choose the categories, they can select the apply some filters.
+[00:04:05]  Everything okay okay so so how will you design that particular page like the home page of a um e-commerce website
+[00:04:17]  Okay, I will just first I will break down the code, break down the particular elements which are presenting in that web page, home page.
+[00:04:27]  Then I will execute my code with what they need to run like that.
+[00:04:31]  No, no, I want the detail.
+[00:04:33]  So I want your answer in a developer perspective only.
+[00:04:37]  So as a developer, if you see a particular image, like for example, the requirement is given to you, I need a website like this.
+[00:04:42]  So I'm seeing that.
+[00:04:43]  So tell me like,
+[00:04:46]  What you can do is like you can share your screen and you can go to Amazon website, see the homepage and tell me how you will build that website.
+[00:04:56]  Okay, I understand.
+[00:04:59]  Yeah, the share screen.
+[00:05:09]  So I am searching, wait a minute, I was searching for share screen where it is.
+[00:05:13]  Okay, share screen is next to the video icon.
+[00:05:15]  There will be a box and the arrow kind of thing.
+[00:05:17]  Ah, yeah, yeah, I'll find it.
+[00:05:21]  Okay.
+[00:05:25]  Is it visible, sir?
+[00:05:26]  No, it is not visible.
+[00:05:42]  Share your entire screen.
+[00:05:44]  Yeah.
+[00:05:45]  So if you click that, you will get an option.
+[00:05:48]  You have to select entire screen.
+[00:05:49]  Okay.
+[00:05:53]  Is it visible, sir?
+[00:05:56]  Yes, it is visible.
+[00:06:06]  Click on it.
+[00:06:10]  So here you are seeing some list of products and on your left hand side you are seeing some filters, drop by filters and on top you are seeing the navigation bar.
+[00:06:21]  So if this is the requirement given to you, so tell me how you will break this into multiple pieces and how you will develop and explain each part.
+[00:06:30]  Like if you are using CSS.
+[00:06:34]  For responsive website if you are using anything so which technology will use like how we will design so or tell me in detail about this page
+[00:06:44]  Okay.
+[00:06:53]  So I think I can't do it, sir.
+[00:06:57]  What is the challenge or what is the blocker that you are resisting yourself to develop this kind of a web page?
+[00:07:07]  First of all, I have built a normal web page, sir, not this much.
+[00:07:14]  I have never tried this.
+[00:07:16]  Okay, so this is also a small web page, right?
+[00:07:18]  I'm asking you to do only HTML and CSS, not JavaScript.
+[00:07:23]  So I'm not asking you if I click something, it has to go somewhere.
+[00:07:26]  It's just static.
+[00:07:29]  Okay, then what do you want from this?
+[00:07:33]  So I just want, so for example, this is the static page.
+[00:07:35]  Like if you click on something, it will not happen anything.
+[00:07:38]  So just for you, just for visual purpose, you are creating like the static website.
+[00:07:45]  So how will you do that?
+[00:07:48]  With using elements and whatever they required elements.
+[00:07:52]  Yeah, for example, you have some data like you are having some images like product images, product title, product description, price something.
+[00:08:00]  So per page you have to display four products like this.
+[00:08:05]  And on your left hand side, you have to develop like these like filters, pricing filters.
+[00:08:11]  Category filter something so how will you do this thing like how will you uh choose that square boxes like square check boxes and how will you so using which element you will apply this price bar like drag and drop
+[00:08:28]  Yeah.
+[00:08:32]  Sir, I will explain this central moment only, sir.
+[00:08:36]  Okay.
+[00:08:38]  We can add an image with an image tag in HTML, sir.
+[00:08:41]  Okay.
+[00:08:42]  Also, we can apply display flex under flex wrap to come in this line.
+[00:08:52]  And also, we can apply here paragraph element, whatever content we want to show them.
+[00:08:57]  Okay, so what is the flex direction you will use for this particular card alone?
+[00:09:02]  Flex or row, sir?
+[00:09:05]  Okay, we'll use row.
+[00:09:05]  Flex direction, row.
+[00:09:08]  Okay, then how paragraph will come in a column next to the image?
+[00:09:16]  Okay, I just confused it, sir.
+[00:09:18]  I was thinking about this law, all the images.
+[00:09:21]  So that is a different container.
+[00:09:23]  That is different card container.
+[00:09:25]  Yeah.
+[00:09:27]  Yes.
+[00:09:29]  I will use flex column.
+[00:09:32]  Flex direction is column only, sir.
+[00:09:34]  Okay.
+[00:09:36]  So you use the paragraph element and then there is something called some something right like the stars and all.
+[00:09:42]  So for that what you will use?
+[00:09:45]  Sir, I think the topic was till now not yet covered, I think, sir.
+[00:09:51]  What else?
+[00:09:52]  Stars is like also like images only.
+[00:09:54]  Like full star, half star, like that only, right?
+[00:09:57]  That you can take images.
+[00:10:00]  but in the span element.
+[00:10:05]  Okay.
+[00:10:07]  Okay.
+[00:10:07]  Next, you have a price something.
+[00:10:09]  So, which you'll use?
+[00:10:12]  We can use a heading element or something.
+[00:10:15]  We can use heading elements.
+[00:10:17]  Okay.
+[00:10:17]  So how do you style that button?
+[00:10:22]  With the use of, with the help of button elements.
+[00:10:28]  We can use the background color over here under border radius.
+[00:10:35]  Okay, so what is the border radius property that you will apply?
+[00:10:43]  I will zero, zero.
+[00:10:47]  Border radius is zero pixel.
+[00:10:51]  No, no, sir.
+[00:10:52]  It will, I think it may be 15 to 20px, sir.
+[00:11:00]  Okay.
+[00:11:05]  So, how will you get only four product details?
+[00:11:08]  Like, how will you divide this in such that you will get only four in a desktop view?
+[00:11:16]  Okay.
+[00:11:24]  So by giving those container elements, we can adjust.
+[00:11:31]  Okay, so what we'll use, like, based on which thing, like, you'll call three, call four, like, how you'll decide that thing?
+[00:11:44]  So I think those concepts are not done, I think.
+[00:11:48]  Okay.
+[00:11:50]  So bootstrap is not covered?
+[00:11:52]  No, it's not covered.
+[00:11:55]  Okay.
+[00:11:58]  Okay, tell me like how will you implement this particular navbar?
+[00:12:01]  On top there is a navbar, right?
+[00:12:04]  Yes, sir.
+[00:12:05]  How will you build this navbar?
+[00:12:08]  With the use of navigation element, we can build it, sir.
+[00:12:13]  Okay.
+[00:12:14]  So, for example, if you want to do like in-page routing, like how will you do that?
+[00:12:23]  Page routing for example if you click on for example anything like for example mobile something so in the same page it will go to the next section like section navigation
+[00:12:36]  we can use target blank i think sir
+[00:12:42]  Target blank.
+[00:12:47]  So we'll use IDs and in the HRF, we'll use that particular ID so that it will go to that particular section.
+[00:12:54]  Okay.
+[00:13:00]  Okay.
+[00:13:04]  Okay, sir.
+[00:13:08]  Okay, so tell me something about like, so you might have some hands-on experience on building some website.
+[00:13:14]  So out of that, like tell me something like how will you design some application like?
+[00:13:22]  First of all, I will analyze what they want from the output they want.
+[00:13:28]  I will analyze that first.
+[00:13:30]  After that, I will break down that layout into your borders or something, different parts.
+[00:13:39]  I just understand first what they need and I will do what they need, sir.
+[00:13:46]  Okay.
+[00:13:54]  So can you show some websites which you have developed as part of your training process?
+[00:14:03]  Do you have any website handy?
+[00:14:07]  Website handles?
+[00:14:08]  I just did anything.
+[00:14:10]  Wait, sir.
+[00:15:01]  Hello?
+[00:15:19]  Hello, Benitesh.
+[00:15:20]  Yes.
+[00:15:22]  Wait a minute.
+[00:15:23]  I will show it.
+[00:16:19]  You can click on the cross symbol.
+[00:16:24]  Click on it.
+[00:16:25]  Yeah.
+[00:16:25]  Okay.
+[00:16:32]  I was just searching if you'd survey it in a minute.
+[00:16:35]  Okay.
+[00:17:06]  Okay, show me the website.
+[00:17:10]  Not i think i have done this i know how to use this sir okay tell me like how you developed this one i mean uh walk me through your code like how you developed this particular web page so whatever you have built uh till that you can walk me through
+[00:17:25]  okay so first of all they have asked for us to build the same universities that
+[00:17:31]  So I have done this paragraph element.
+[00:17:36]  Okay, so basically in one particular part, you have used header tag.
+[00:17:43]  As well as this all four paragraph tags.
+[00:17:48]  Okay, so how did you choose the background color and how did you set that text and all?
+[00:17:53]  With the help of this card container, sir.
+[00:17:57]  Okay.
+[00:18:00]  Go to your HTML code and then what is the next section?
+[00:18:04]  Next section I have in...
+[00:18:08]  Okay.
+[00:18:10]  You have another do and you have a, okay.
+[00:18:13]  So here you have used the semantic tag header.
+[00:18:17]  Yes, sir.
+[00:18:18]  Yeah.
+[00:18:20]  Yeah, you have to walk me through your code.
+[00:18:23]  I'm telling what you have written.
+[00:18:26]  Here I have just wrote a header tag to display this.
+[00:18:31]  We can parse.
+[00:18:34]  Okay, why you kept that in a nav?
+[00:18:37]  Especially A in the nav and we can parse separately.
+[00:18:43]  I think, I think,
+[00:18:50]  I think I kept it by mistake, sir.
+[00:18:55]  Okay, you can walk me through.
+[00:18:56]  So next you have used the paragraph.
+[00:19:00]  Yes, sir.
+[00:19:01]  How did you apply the italic styling?
+[00:19:03]  Yes, sir.
+[00:19:04]  Posted on September 5th for this.
+[00:19:06]  I have used styles.
+[00:19:10]  For this i have used the color and as well as okay so here instead of using directly the paragraph tag why can't we use i tag because it will be already italics uh if i if we use i tag
+[00:19:23]  then it will automatically come in italian font right like why why paragraph tag i tag I, yeah, just I.
+[00:19:33]  Instead of P, we'll just give I.
+[00:19:38]  Sir, I don't know how to use that, sir.
+[00:19:40]  I think instead also they didn't said about iTag.
+[00:19:46]  Okay, yeah.
+[00:19:47]  Go to HTML.
+[00:19:48]  The ID or else like paragraph element, we can use like this.
+[00:19:54]  And as well as we can give the IDs.
+[00:20:00]  TML code and let us go to the next part like next section.
+[00:20:07]  Here is the unordered list, sir.
+[00:20:10]  Okay.
+[00:20:11]  With the help of this, we can get this output like this, which consists of bullet points.
+[00:20:22]  And again.
+[00:20:25]  Okay, I had to attack like breathing balls and then below how are you displaying these videos?
+[00:20:31]  Sir?
+[00:20:32]  So below this there are videos, right?
+[00:20:34]  Yes, sir.
+[00:20:35]  We can use video tag with SRC attribute and we can give the URL as the value of SRC, sir.
+[00:20:44]  So here there should be only one video, right?
+[00:20:47]  Like in your thing, why we are seeing two particular things.
+[00:20:52]  Below is the video, above is some black or something we are getting.
+[00:21:04]  And there is a lot of space, right?
+[00:21:06]  Like, how will you fix this layout issue or, like, a visible issue?
+[00:21:20]  So in the requirement, it is just coming below the header tag and it is like a normal video.
+[00:21:25]  But in your thing, it is coming like there is a month space between the header and the video.
+[00:21:30]  And in between, there is some black color image as well.
+[00:21:35]  So how do you fix this particular issue?
+[00:21:57]  I am not thinking.
+[00:22:27]  They all down in the house.
+[00:22:33]  Presente.
+[00:22:37]  Sir, I think I need to keep this breathing element and this video element in a div tag that we can easily come one after one, sir.
+[00:22:51]  Okay, fine.
+[00:22:52]  So what role do div and span elements play in structuring HTML content?
+[00:23:01]  It was like div container is like a list of, it is like a container element sir, divs.
+[00:23:08]  We can store multiple elements in the div tag, like example adding paragraph.
+[00:23:14]  If we apply styles to the div tag in the, in the,
+[00:23:22]  Example, if we consider that division and parent element in the children elements also get styled with the help of when we try to style the div tag, also the children's tag, children's also get styled, sir.
+[00:23:36]  Okay.
+[00:23:37]  So in HTML, like why do developers use semantic tags or like why they prefer semantic tags over like generic tags in HTML?
+[00:23:46]  Yes, sir.
+[00:23:49]  If we, it is also like content elements that if, ah, Rajapal.
+[00:23:58]  So if we see here, there are lots of due tax.
+[00:24:04]  Sometimes we may get confused that where for which element we are using this due tax.
+[00:24:12]  If we use those semantic elements like footer.
+[00:24:17]  header like if we use those we can easily understand for the which element is using for this code sir
+[00:24:28]  okay so what is difference between inline element and block level elements in html and can you provide some examples for inline and block level elements
+[00:24:40]  Que...
+[00:24:56]  Sir, from here, style is also an inline element, sir.
+[00:25:01]  Okay.
+[00:25:02]  Style.
+[00:25:05]  ¿Ok?
+[00:25:09]  Can give styles from directly from the HTML without using of CSS.
+[00:25:15]  So that is the inline styling.
+[00:25:19]  We don't call it like inline element.
+[00:25:22]  Okay.
+[00:25:24]  So what is the basic difference between inline element and block level element?
+[00:25:34]  And then.
+[00:25:40]  Sorry, sir, I can't remember that.
+[00:25:42]  Okay.
+[00:25:43]  So can you explain the structure of HTML?
+[00:25:50]  HTML document.
+[00:25:52]  So how do we...
+[00:25:56]  Or like basic skeleton of HTML document, how it should look like.
+[00:26:07]  I don't understand what you are saying.
+[00:26:09]  Can you please?
+[00:26:10]  Okay, so here this is a skeleton, right?
+[00:26:12]  Like doc type HTML and then we have HTML tags and then we have head tags and then we have body tag.
+[00:26:18]  So explain about the skeleton.
+[00:26:19]  Like so in which tag, what are the things we can do?
+[00:26:23]  So in head tag, like what is the purpose of head tag?
+[00:26:27]  What is the purpose of body tag?
+[00:26:29]  And why do we need to use like doc type declaration in HTML?
+[00:26:35]  Those details you can discuss.
+[00:26:37]  So this doc type HTML is to understand that what we are...
+[00:26:47]  Providing the language to understand the browser we can specify in it we can specify in this doc type html with this the system will easily understand
+[00:27:01]  what the code is going on and which language is going on
+[00:27:08]  And I think this header and HTML, header and body, they have in the...
+[00:27:16]  Body tag only we can able to write the all the elements that we are able to see in the
+[00:27:24]  example this next wave intensive or this code playground something whatever we want we have to display that we should we have to write in body tag sir
+[00:27:37]  This is the close tag that we have to close.
+[00:27:41]  Okay.
+[00:27:41]  So in which cases we should use the break tag in HTML?
+[00:27:47]  BR tag.
+[00:27:48]  Okay.
+[00:27:49]  Break.
+[00:27:52]  Break tag we usually use to break a line or break a sentence or something else break an element in that cases we can use it we can use that sir if you want an example i will show you sir okay
+[00:28:48]  Sir, we keep here BR tag.
+[00:28:50]  Sir, from this it can separate the both tags, sir.
+[00:28:55]  Okay.
+[00:28:56]  So, what are CSS selectors and why are they fundamental in styling web pages?
+[00:29:06]  CSS selectors or there are I think four types of selectors are there sir.
+[00:29:14]  Usually we can start that with the
+[00:29:25]  Yeah, so what are the selectors?
+[00:29:30]  We can use with the dot sir.
+[00:29:33]  Dot is for which kind of selector class or ID?
+[00:29:36]  Class for only for class selector sir.
+[00:29:39]  Okay.
+[00:29:39]  And we can also use the hash ID.
+[00:29:43]  It is for ID selector sir.
+[00:29:48]  We can also directly implement the style with using element name like the paragraph and h1 for heading element like that.
+[00:30:00]  Universal Selector
+[00:30:03]  Universal selector, it represents with star selector, sir, I think.
+[00:30:09]  Okay.
+[00:30:10]  So, for example, what are the risks of overusing ID selectors in your CSS?
+[00:30:16]  Sir, sir, can you please repeat it once again?
+[00:30:18]  Okay.
+[00:30:19]  Risk of overusing ID selector in CSS.
+[00:30:23]  Who are using?
+[00:30:25]  Yeah, for example, you are building a website and you have used ID selectors maximum.
+[00:30:29]  You are using all ID selectors.
+[00:30:31]  So what is the risk or like what is the one challenge that we'll face if we use like many ID selectors in CSS styling?
+[00:30:43]  So with the use of ID element, we can directly
+[00:30:50]  We can directly apply to the element which we are trying to style that.
+[00:30:56]  In that case, what issues we can face?
+[00:31:02]  Okay.
+[00:31:03]  So what elements make up the CSS box model?
+[00:31:10]  What elements make up the CSS box model?
+[00:31:12]  So in CSS, we call some box model, right?
+[00:31:15]  So we have five properties for a box model or like five elements.
+[00:31:18]  So what are those five elements?
+[00:31:22]  Folks and whatnot.
+[00:31:25]  Or CSS box properties we call.
+[00:31:31]  I...
+[00:31:37]  Okay.
+[00:31:38]  Sir, are you asking about this flex directions or no?
+[00:31:41]  No, no, no.
+[00:31:41]  That is not the box property.
+[00:31:44]  So CSS box properties are like height, width, padding, margin and border.
+[00:31:50]  Okay, sir.
+[00:31:51]  Okay.
+[00:31:51]  So what is difference between padding, margin and border?
+[00:31:55]  Okay.
+[00:31:58]  Okay, I will just show you with an example.
+[00:32:00]  Okay, sir.
+[00:32:03]  Are you?
+[00:32:03]  Yeah, yeah.
+[00:32:13]  So what is the difference between padding, margin and border?
+[00:32:45]  Adding is about the...
+[00:32:49]  I'll show you.
+[00:33:00]  Sir, here we are seeing right sir.
+[00:33:03]  Inside this, we are having some space over here.
+[00:33:06]  It is called padding sir.
+[00:33:10]  Okay.
+[00:33:11]  This is border.
+[00:33:13]  Okay.
+[00:33:14]  And whatever we are having after this border, it is called.
+[00:33:22]  Margin, sir.
+[00:33:23]  Okay.
+[00:33:24]  So what is the role of justify content in the flexbox layouts?
+[00:33:30]  Justify content.
+[00:33:32]  Okay.
+[00:33:33]  Justify content we usually use to...
+[00:33:37]  Style an element or we keep this element to a side i mean flex start and flex end or space between those elements
+[00:33:49]  okay in that cases we can use your just fake and answer okay so how do flex grow and flex shrink affects the flex items
+[00:34:01]  FlexGrow is defaultly
+[00:34:06]  Flex grow is default value is 0 sir and we can when we apply 1 it will grow sir like it will occupy lots more space for that element.
+[00:34:19]  Okay.
+[00:34:20]  Flexus shrink.
+[00:34:21]  What does shrink do?
+[00:34:23]  It will congest sir.
+[00:34:26]  Okay.
+[00:34:33]  So have you used any version controls as part of, do you know about any version controlling, version control tools?
+[00:34:41]  No, sir.
+[00:34:43]  Git or GitHub?
+[00:34:46]  So not it started then.
+[00:34:48]  Okay.
+[00:34:49]  So in JavaScript, like,
+[00:34:52]  Can you explain what is pass by reference in terms of like objects and arrays?
+[00:34:59]  How and how it applies to objects and arrays like pass by reference?
+[00:35:04]  Pass by reference.
+[00:35:07]  Okay, I will show you with an, I think I have saved that.
+[00:35:11]  Wait a minute, sir.
+[00:35:19]  Oh, yeah.
+[00:35:20]  Pass my defense.
+[00:35:37]  How can I say?
+[00:35:43]  Sir, the...
+[00:35:55]  Tell me what is pass by reference?
+[00:39:22]  Hi Tim, the candidate got disconnected and he nodded on 5 minutes completed.
+[00:39:28]  So just give me 2 minutes and I will be gone.
+[00:43:29]  Is that?
+[00:43:36]  Yes, the candidate's laptop has been hanged and it's not been restarting.
+[00:43:41]  So this can be rescheduled.
+[00:43:44]  Thanks for waiting.
+[00:43:45]  Yeah, thank you.

@@ -1,0 +1,18 @@
+# virtual env
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# videos / large media
+DownloadedVideos/
+*.mp4
+
+# misc
+.env
+bigquery-credentials.json
+*.json
+
+.streamlit/secrets.toml
