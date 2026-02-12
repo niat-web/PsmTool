@@ -866,4 +866,3 @@ def app():
             st.balloons()
         else:
             st.error("Invalid Input Data")
-

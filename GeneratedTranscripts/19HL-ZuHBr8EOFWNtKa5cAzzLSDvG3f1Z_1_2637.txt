@@ -61,10 +61,15 @@
 [00:04:46]  What you can do is like you can share your screen and you can go to Amazon website, see the homepage and tell me how you will build that website.
 [00:04:56]  Okay, I understand.
 [00:04:59]  Yeah, the share screen.
-[00:05:09]  So I am searching, wait a minute, I was searching for share screen where it is.
-[00:05:13]  Okay, share screen is next to the video icon.
+[00:05:09]  So I am searching.
+[00:05:10]  Wait a minute.
+[00:05:11]  I was searching for share screen.
+[00:05:12]  Where it is?
+[00:05:13]  Okay.
+[00:05:13]  Share screen is next to the video icon.
 [00:05:15]  There will be a box and the arrow kind of thing.
-[00:05:17]  Ah, yeah, yeah, I'll find it.
+[00:05:17]  Oh, yeah.
+[00:05:18]  I'll find it.
 [00:05:21]  Okay.
 [00:05:25]  Is it visible, sir?
 [00:05:26]  No, it is not visible.
@@ -211,8 +216,8 @@
 [00:18:23]  I'm telling what you have written.
 [00:18:26]  Here I have just wrote a header tag to display this.
 [00:18:31]  We can parse.
-[00:18:34]  Okay, why you kept that in a nav?
-[00:18:37]  Especially A in the nav and we can parse separately.
+[00:18:34]  Okay, why you kept the tina now?
+[00:18:37]  Especially a in the now and we can parse separately.
 [00:18:43]  I think, I think,
 [00:18:50]  I think I kept it by mistake, sir.
 [00:18:55]  Okay, you can walk me through.
@@ -231,7 +236,7 @@
 [00:19:47]  Go to HTML.
 [00:19:48]  The ID or else like paragraph element, we can use like this.
 [00:19:54]  And as well as we can give the IDs.
-[00:20:00]  TML code and let us go to the next part like next section.
+[00:20:00]  HTML code and let us go to the next part like next section.
 [00:20:07]  Here is the unordered list, sir.
 [00:20:10]  Okay.
 [00:20:11]  With the help of this, we can get this output like this, which consists of bullet points.

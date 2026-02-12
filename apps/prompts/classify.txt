@@ -43,12 +43,14 @@ Required fields: `question_text`, `answer_text`, `question_type`, `question_conc
     *   `9-10`: Excellent, comprehensive answer.
 
 **3. TECH STACK STANDARDIZATION (`question_concept`)**
-Map the question to the *single best fit* from this list.
-*   **Web Frontend:** HTML, CSS, BOOTSTRAP, JAVASCRIPT, TYPESCRIPT, REACT_JS, NEXT_JS.
-*   **Web Backend:** NODE_JS, EXPRESS_JS, SPRING_BOOT, REST_API, PYTHON, JAVA.
-*   **Data:** SQL, DATABASES, AI_ML, DATA_SCIENCE.
-*   **CS Basics:** DSA, OOP, SYSTEM_DESIGN, OPERATING_SYSTEM, COMPUTER_NETWORKING.
-*   **Tools/Other:** GIT, DOCKER, CLOUD_COMPUTING, AGILE, APTITUDE, ENGLISH, BEHAVIORAL.
+Return EXACTLY ONE value from this list:
+`HTML`, `CSS`, `BOOTSTRAP`, `JAVASCRIPT`, `TYPESCRIPT`, `REACT_JS`, `NEXT_JS`, `NODE_JS`, `EXPRESS_JS`, `SPRING_BOOT`, `REST_API`, `PYTHON`, `JAVA`, `SQL`, `DATABASES`, `AI_ML`, `DATA_SCIENCE`, `DSA`, `OOP`, `SYSTEM_DESIGN`, `OPERATING_SYSTEM`, `COMPUTER_NETWORKING`, `GIT`, `DOCKER`, `CLOUD_COMPUTING`, `AGILE`, `APTITUDE`, `ENGLISH`, `BEHAVIORAL`, `GENERAL`.
+
+Rules:
+*   Do NOT output umbrella/group labels such as `WEB_FRONTEND`, `WEB_BACKEND`, `DATA`, `CS_BASICS`, or `TOOLS_OTHER`.
+*   Use `GENERAL` for cross-topic/meta questions (learning journey, topics covered, comfort/confidence levels, progress updates) that are not testing one specific tech stack.
+*   Use `GENERAL` if multiple stacks are mentioned and no single stack is clearly dominant.
+*   Use a specific tech stack only when the question is clearly centered on that stack.
 
 **4. TOPIC & SUB_TOPIC (HIERARCHY RULES)**
 *   **`topic`**: This must be a **CHAPTER** or **MODULE** inside the Tech Stack.

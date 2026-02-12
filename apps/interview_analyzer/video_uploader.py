@@ -463,4 +463,3 @@ def app():
                     st.error("Transcript generation failed.")
             else:
                 st.error("Please paste metadata row AND upload a file.")
-
